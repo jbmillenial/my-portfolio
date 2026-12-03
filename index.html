@@ -5,12 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Mathew Babdang Joseph — IT Infrastructure, Networking, Cloud and Cybersecurity professional.">
     <meta name="author" content="Mathew Babdang Joseph">
+    <meta name="theme-color" content="#080808" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f7f7f5" media="(prefers-color-scheme: light)">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Mathew Babdang Joseph">
+    <meta property="og:title" content="Mathew Babdang Joseph | IT Infrastructure & Cybersecurity">
+    <meta property="og:description" content="IT professional focused on building, managing, and securing reliable technology infrastructure across Windows Server, Azure, networking, and security operations.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Mathew Babdang Joseph | IT Infrastructure & Cybersecurity">
+    <meta name="twitter:description" content="IT Infrastructure, Networking, Cloud, and Cybersecurity portfolio.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080808'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='22' letter-spacing='-1' fill='%23f2f2f2'%3EMBJ%3Ctspan fill='%23c8ff3d'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E">
 
     <title>Mathew Babdang Joseph | IT Infrastructure & Cybersecurity</title>
 
-    <!-- Google Fonts -->
+    <!-- Preconnect & Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://api.rss2json.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Prevent theme flash before CSS loads -->
@@ -30,11 +46,13 @@
 </head>
 <body>
 
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
     <!-- =========================
          NAVIGATION
     ========================== -->
     <header class="site-header">
-        <nav class="navbar">
+        <nav class="navbar" aria-label="Primary navigation">
             <a href="#home" class="logo">
                 MBJ<span>.</span>
             </a>
@@ -45,6 +63,7 @@
                 <a href="#certifications">Certifications</a>
                 <a href="#stack">Stack</a>
                 <a href="#projects">Projects</a>
+                <a href="#writing">Writing</a>
                 <a href="#contact">Contact</a>
                 <a href="https://mathewjoseph.hashnode.dev" target="_blank" rel="noopener noreferrer">Blog ↗</a>
             </div>
@@ -76,14 +95,51 @@
                 <a href="#contact" class="nav-cta">
                     Let's Talk
                 </a>
+
+                <button
+                    type="button"
+                    class="menu-toggle"
+                    id="mobile-menu-toggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="mobile-nav"
+                >
+                    <svg class="icon-menu" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                        <path d="M4 7h16"></path>
+                        <path d="M4 12h16"></path>
+                        <path d="M4 17h16"></path>
+                    </svg>
+                    <svg class="icon-close" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                        <path d="M18 6 6 18"></path>
+                        <path d="m6 6 12 12"></path>
+                    </svg>
+                </button>
             </div>
         </nav>
+
+        <!-- Mobile Navigation Drawer -->
+        <div class="mobile-nav" id="mobile-nav" hidden>
+            <div class="mobile-nav-inner">
+                <a href="#about"><span>01</span> About</a>
+                <a href="#experience"><span>02</span> Experience</a>
+                <a href="#certifications"><span>03</span> Certifications</a>
+                <a href="#stack"><span>04</span> Stack</a>
+                <a href="#projects"><span>05</span> Projects</a>
+                <a href="#writing"><span>06</span> Writing</a>
+                <a href="#contact"><span>07</span> Contact</a>
+                <div class="mobile-nav-socials">
+                    <a href="https://linkedin.com/in/mathewbabdangjoseph" target="_blank" rel="noopener noreferrer" class="mono">LINKEDIN ↗</a>
+                    <a href="https://github.com/jbmillenial" target="_blank" rel="noopener noreferrer" class="mono">GITHUB ↗</a>
+                    <a href="https://mathewjoseph.hashnode.dev" target="_blank" rel="noopener noreferrer" class="mono">HASHNODE ↗</a>
+                </div>
+            </div>
+        </div>
     </header>
 
     <!-- =========================
          MAIN
     ========================== -->
-    <main>
+    <main id="main-content">
 
         <!-- HERO -->
         <section class="hero" id="home">
@@ -97,6 +153,10 @@
                     <span>Babdang Joseph.</span>
                 </h1>
 
+                <p class="print-contact mono" hidden>
+                    mathdominion@gmail.com · linkedin.com/in/mathewbabdangjoseph · github.com/jbmillenial · mathewjoseph.hashnode.dev
+                </p>
+
                 <div class="hero-bottom">
                     <p class="hero-description">
                         IT professional focused on building, managing
@@ -106,6 +166,9 @@
                     <div class="hero-actions">
                         <a href="#projects" class="button button-primary">
                             View my work
+                        </a>
+                        <a href="assets/Mathew-Babdang-Joseph-CV.pdf" download="Mathew-Babdang-Joseph-CV.pdf" class="button button-secondary">
+                            Download CV ↓
                         </a>
                         <a href="#about" class="button button-secondary">
                             About me
@@ -172,7 +235,7 @@
 
             <div class="experience-list">
                 <!-- Role 1 -->
-                <article class="exp-item">
+                <article class="exp-item" data-skills="windows-server,active-directory,gpo,microsoft-365,backups-dr,it-asset-mgmt">
                     <div class="exp-meta">
                         <span class="exp-period">JUL 2026 — PRESENT</span>
                         <span class="exp-org">FHEMFEL HOMES</span>
@@ -198,18 +261,18 @@
                         </ul>
 
                         <div class="exp-stack">
-                            <span>Windows Server</span>
-                            <span>Active Directory</span>
-                            <span>Group Policy</span>
-                            <span>Microsoft 365</span>
-                            <span>Backups & DR</span>
-                            <span>IT Asset Mgmt</span>
+                            <button type="button" class="skill-chip" data-skill="windows-server">Windows Server</button>
+                            <button type="button" class="skill-chip" data-skill="active-directory">Active Directory</button>
+                            <button type="button" class="skill-chip" data-skill="gpo">Group Policy</button>
+                            <button type="button" class="skill-chip" data-skill="microsoft-365">Microsoft 365</button>
+                            <button type="button" class="skill-chip" data-skill="backups-dr">Backups &amp; DR</button>
+                            <button type="button" class="skill-chip" data-skill="it-asset-mgmt">IT Asset Mgmt</button>
                         </div>
                     </div>
                 </article>
 
                 <!-- Role 2 -->
-                <article class="exp-item">
+                <article class="exp-item" data-skills="microsoft-365,active-directory,vpn,endpoint-security,windows-patching,windows-server">
                     <div class="exp-meta">
                         <span class="exp-period">OCT 2024 — NOV 2025</span>
                         <span class="exp-org">ADV SWISS</span>
@@ -236,17 +299,17 @@
                         </ul>
 
                         <div class="exp-stack">
-                            <span>Microsoft 365</span>
-                            <span>Active Directory</span>
-                            <span>VPN & Remote Support</span>
-                            <span>Endpoint Security</span>
-                            <span>Windows Patching</span>
+                            <button type="button" class="skill-chip" data-skill="microsoft-365">Microsoft 365</button>
+                            <button type="button" class="skill-chip" data-skill="active-directory">Active Directory</button>
+                            <button type="button" class="skill-chip" data-skill="vpn">VPN &amp; Remote Support</button>
+                            <button type="button" class="skill-chip" data-skill="endpoint-security">Endpoint Security</button>
+                            <button type="button" class="skill-chip" data-skill="windows-patching">Windows Patching</button>
                         </div>
                     </div>
                 </article>
 
                 <!-- Role 3 -->
-                <article class="exp-item">
+                <article class="exp-item" data-skills="active-directory,dns-dhcp,vpn,networking,zendesk,security-monitoring,hardening">
                     <div class="exp-meta">
                         <span class="exp-period">SEP 2023 — AUG 2024</span>
                         <span class="exp-org">FEDERAL MORTGAGE BANK OF NIGERIA</span>
@@ -272,12 +335,12 @@
                         </ul>
 
                         <div class="exp-stack">
-                            <span>Active Directory</span>
-                            <span>DNS / DHCP</span>
-                            <span>VPN & Firewalls</span>
-                            <span>Routers & Switches</span>
-                            <span>Zendesk</span>
-                            <span>IT Audits</span>
+                            <button type="button" class="skill-chip" data-skill="active-directory">Active Directory</button>
+                            <button type="button" class="skill-chip" data-skill="dns-dhcp">DNS / DHCP</button>
+                            <button type="button" class="skill-chip" data-skill="vpn">VPN &amp; Firewalls</button>
+                            <button type="button" class="skill-chip" data-skill="networking">Routers &amp; Switches</button>
+                            <button type="button" class="skill-chip" data-skill="zendesk">Zendesk</button>
+                            <button type="button" class="skill-chip" data-skill="hardening">IT Audits</button>
                         </div>
                     </div>
                 </article>
@@ -304,7 +367,7 @@
             </div>
 
             <div class="certs-grid">
-                <div class="cert-card">
+                <a class="cert-card" href="https://learn.microsoft.com/api/credentials/share/en-gb/mathewjoseph-2359/B43914478538D429?sharingId=9EF7997DAF001648" target="_blank" rel="noopener noreferrer">
                     <div class="cert-top">
                         <span class="cert-status">Earned</span>
                         <span class="cert-year">2024</span>
@@ -315,9 +378,11 @@
                     <p class="cert-issuer">
                         Microsoft Certified: Azure Administrator Associate
                     </p>
-                </div>
 
-                <div class="cert-card">
+                    <span class="cert-link mono">Verify credential ↗</span>
+                </a>
+
+                <a class="cert-card" href="https://www.credly.com/badges/12c6b336-d0b1-4c8c-af71-c45699473a78/linked_in_profile" target="_blank" rel="noopener noreferrer">
                     <div class="cert-top">
                         <span class="cert-status">Earned</span>
                         <span class="cert-year">2024</span>
@@ -328,9 +393,12 @@
                     <p class="cert-issuer">
                         Cisco Certified CyberOps Associate
                     </p>
-                </div>
 
-                <div class="cert-card">
+                    <span class="cert-link mono">Verify credential ↗</span>
+                </a>
+
+                <!-- Replace href below with your ISC2 CC Credly badge link when ready -->
+                <a class="cert-card" href="https://www.isc2.org/certifications/cc" target="_blank" rel="noopener noreferrer">
                     <div class="cert-top">
                         <span class="cert-status">Earned</span>
                         <span class="cert-year">2024</span>
@@ -341,9 +409,11 @@
                     <p class="cert-issuer">
                         ISC2 Certified in Cybersecurity
                     </p>
-                </div>
 
-                <div class="cert-card">
+                    <span class="cert-link mono">Program overview ↗</span>
+                </a>
+
+                <a class="cert-card" href="https://www.coursera.org/account/accomplishments/specialization/V0AZIV3R53IJ" target="_blank" rel="noopener noreferrer">
                     <div class="cert-top">
                         <span class="cert-status">Earned</span>
                         <span class="cert-year">2025</span>
@@ -354,7 +424,9 @@
                     <p class="cert-issuer">
                         Google Cybersecurity Specialization
                     </p>
-                </div>
+
+                    <span class="cert-link mono">Verify credential ↗</span>
+                </a>
             </div>
         </section>
 
@@ -374,7 +446,7 @@
                 <p>
                     A practical stack spanning IT administration,
                     cloud/virtualization, networking, security, and
-                    systems.
+                    systems. Click any skill to highlight matching roles and projects.
                 </p>
             </div>
 
@@ -383,13 +455,13 @@
                     <span class="stack-number">01</span>
                     <h3>IT Support & Cloud</h3>
                     <ul>
-                        <li>Microsoft 365 / Entra ID</li>
-                        <li>Active Directory & GPO</li>
-                        <li>Microsoft Intune / MDM</li>
-                        <li>Google Workspace</li>
-                        <li>Microsoft Azure</li>
-                        <li>AWS</li>
-                        <li>Zendesk / AnyDesk</li>
+                        <li><button type="button" class="skill-chip" data-skill="microsoft-365">Microsoft 365 / Entra ID</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="active-directory">Active Directory &amp; GPO</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="intune">Microsoft Intune / MDM</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="google-workspace">Google Workspace</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="azure">Microsoft Azure</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="aws">AWS</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="zendesk">Zendesk / AnyDesk</button></li>
                     </ul>
                 </div>
 
@@ -397,12 +469,12 @@
                     <span class="stack-number">02</span>
                     <h3>Networking & Firewalls</h3>
                     <ul>
-                        <li>DNS & DHCP</li>
-                        <li>IP Routing & TCP/IP</li>
-                        <li>VPN</li>
-                        <li>Cisco / Sophos / pfSense</li>
-                        <li>Wireshark</li>
-                        <li>Network Diagnostics</li>
+                        <li><button type="button" class="skill-chip" data-skill="dns-dhcp">DNS &amp; DHCP</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="networking">IP Routing &amp; TCP/IP</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="vpn">VPN</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="networking">Cisco / Sophos / pfSense</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="wireshark">Wireshark</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="networking">Network Diagnostics</button></li>
                     </ul>
                 </div>
 
@@ -410,12 +482,12 @@
                     <span class="stack-number">03</span>
                     <h3>Cybersecurity</h3>
                     <ul>
-                        <li>Splunk (SIEM)</li>
-                        <li>Security Monitoring</li>
-                        <li>IAM & Access Control</li>
-                        <li>Endpoint Protection</li>
-                        <li>System Hardening</li>
-                        <li>Backup & Disaster Recovery</li>
+                        <li><button type="button" class="skill-chip" data-skill="splunk">Splunk (SIEM)</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="security-monitoring">Security Monitoring</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="active-directory">IAM &amp; Access Control</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="endpoint-security">Endpoint Protection</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="hardening">System Hardening</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="backups-dr">Backup &amp; Disaster Recovery</button></li>
                     </ul>
                 </div>
 
@@ -423,12 +495,12 @@
                     <span class="stack-number">04</span>
                     <h3>Systems & Virtualization</h3>
                     <ul>
-                        <li>Windows PC & Server</li>
-                        <li>Linux & Mac OS</li>
-                        <li>VMware & VirtualBox</li>
-                        <li>Proxmox</li>
-                        <li>Python & Bash</li>
-                        <li>Raspberry Pi OS</li>
+                        <li><button type="button" class="skill-chip" data-skill="windows-server">Windows PC &amp; Server</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="linux">Linux &amp; Mac OS</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="virtualization">VMware &amp; VirtualBox</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="virtualization">Proxmox</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="scripting">Python &amp; Bash</button></li>
+                        <li><button type="button" class="skill-chip" data-skill="linux">Raspberry Pi OS</button></li>
                     </ul>
                 </div>
             </div>
@@ -453,7 +525,7 @@
             </div>
 
             <div class="projects-grid">
-                <article class="project-card">
+                <article class="project-card" data-skills="azure,active-directory,networking,hardening">
                     <div class="project-top">
                         <span>01</span>
                         <span>AZURE</span>
@@ -469,12 +541,12 @@
                         accounts, and identity controls.
                     </p>
 
-                    <a href="#">
+                    <button type="button" class="project-trigger" data-project="azure">
                         View project →
-                    </a>
+                    </button>
                 </article>
 
-                <article class="project-card">
+                <article class="project-card" data-skills="networking,dns-dhcp,vpn,wireshark,virtualization">
                     <div class="project-top">
                         <span>02</span>
                         <span>NETWORKING</span>
@@ -490,12 +562,12 @@
                         tools.
                     </p>
 
-                    <a href="#">
+                    <button type="button" class="project-trigger" data-project="networking">
                         View project →
-                    </a>
+                    </button>
                 </article>
 
-                <article class="project-card">
+                <article class="project-card" data-skills="splunk,security-monitoring,endpoint-security,hardening,linux,windows-server">
                     <div class="project-top">
                         <span>03</span>
                         <span>SECURITY</span>
@@ -511,17 +583,63 @@
                         incident response workflows.
                     </p>
 
-                    <a href="#">
+                    <button type="button" class="project-trigger" data-project="security">
                         View project →
-                    </a>
+                    </button>
                 </article>
+            </div>
+        </section>
+
+        <!-- WRITING (LIVE HASHNODE FEED) -->
+        <section class="section writing" id="writing">
+            <div class="section-label">
+                <span>06</span>
+                <span>LATEST WRITING</span>
+            </div>
+
+            <div class="writing-header">
+                <h2>
+                    Notes from the<br>
+                    terminal &amp; lab.
+                </h2>
+
+                <div class="writing-header-right">
+                    <p>
+                        Technical write-ups, lab walkthroughs, and infrastructure
+                        notes published on Hashnode.
+                    </p>
+                    <a href="https://mathewjoseph.hashnode.dev" target="_blank" rel="noopener noreferrer" class="mono writing-all-link">
+                        ALL ARTICLES ON HASHNODE ↗
+                    </a>
+                </div>
+            </div>
+
+            <div class="writing-grid" id="hashnode-posts" aria-live="polite">
+                <div class="post-card post-skeleton" aria-hidden="true">
+                    <div class="skeleton-line short"></div>
+                    <div class="skeleton-line title"></div>
+                    <div class="skeleton-line body"></div>
+                    <div class="skeleton-line body"></div>
+                </div>
+                <div class="post-card post-skeleton" aria-hidden="true">
+                    <div class="skeleton-line short"></div>
+                    <div class="skeleton-line title"></div>
+                    <div class="skeleton-line body"></div>
+                    <div class="skeleton-line body"></div>
+                </div>
+                <div class="post-card post-skeleton" aria-hidden="true">
+                    <div class="skeleton-line short"></div>
+                    <div class="skeleton-line title"></div>
+                    <div class="skeleton-line body"></div>
+                    <div class="skeleton-line body"></div>
+                </div>
             </div>
         </section>
 
         <!-- CONTACT -->
         <section class="contact section" id="contact">
             <div class="section-label">
-                <span>06</span>
+                <span>07</span>
                 <span>CONTACT</span>
             </div>
 
@@ -539,14 +657,100 @@
                     <a href="mailto:mathdominion@gmail.com" class="button button-primary">
                         Get in touch
                     </a>
+                    <button
+                        type="button"
+                        class="button button-secondary"
+                        id="copy-email-btn"
+                        data-email="mathdominion@gmail.com"
+                    >
+                        <span id="copy-email-label">Copy email</span>
+                    </button>
+                    <a href="https://linkedin.com/in/mathewbabdangjoseph" target="_blank" rel="noopener noreferrer" class="button button-secondary">
+                        LinkedIn ↗
+                    </a>
+                    <a href="https://github.com/jbmillenial" target="_blank" rel="noopener noreferrer" class="button button-secondary">
+                        GitHub ↗
+                    </a>
                     <a href="https://mathewjoseph.hashnode.dev" target="_blank" rel="noopener noreferrer" class="button button-secondary">
-                        Read Hashnode Blog ↗
+                        Hashnode Blog ↗
                     </a>
                 </div>
+
+                <p class="contact-direct mono" id="copy-feedback" aria-live="polite">
+                    mathdominion@gmail.com
+                </p>
             </div>
         </section>
 
     </main>
+
+    <!-- =========================
+         PROJECT DETAIL MODAL
+    ========================== -->
+    <div class="modal-backdrop" id="project-modal" hidden>
+        <div
+            class="modal-dialog"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modal-title"
+            aria-describedby="modal-summary"
+        >
+            <div class="modal-header">
+                <div class="modal-meta mono">
+                    <span id="modal-index">01</span>
+                    <span>·</span>
+                    <span id="modal-category">AZURE</span>
+                </div>
+                <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                        <path d="M18 6 6 18"></path>
+                        <path d="m6 6 12 12"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="modal-body">
+                <h3 id="modal-title">Project Title</h3>
+                <p class="modal-summary" id="modal-summary"></p>
+
+                <div class="modal-section">
+                    <h4 class="mono">ARCHITECTURE &amp; IMPLEMENTATION</h4>
+                    <ul class="modal-list" id="modal-highlights"></ul>
+                </div>
+
+                <div class="modal-section">
+                    <h4 class="mono">KEY OUTCOMES</h4>
+                    <p class="modal-outcome" id="modal-outcome"></p>
+                </div>
+
+                <div class="modal-section">
+                    <h4 class="mono">TOOLS &amp; TECHNOLOGIES</h4>
+                    <div class="modal-stack" id="modal-stack"></div>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <a href="https://github.com/jbmillenial" target="_blank" rel="noopener noreferrer" class="button button-primary" id="modal-primary-link">
+                    Explore on GitHub ↗
+                </a>
+                <a href="https://mathewjoseph.hashnode.dev" target="_blank" rel="noopener noreferrer" class="button button-secondary">
+                    Read Lab Notes ↗
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================
+         FLOATING SKILL FILTER BAR
+    ========================== -->
+    <div class="skill-filter-bar" id="skill-filter-bar" hidden aria-live="polite">
+        <span class="mono skill-filter-status" id="skill-filter-status"></span>
+        <div class="skill-filter-actions">
+            <a href="#experience" class="mono skill-filter-jump" id="filter-jump-exp">Experience</a>
+            <a href="#projects" class="mono skill-filter-jump" id="filter-jump-proj">Projects</a>
+            <button type="button" class="mono skill-filter-clear" id="skill-filter-clear">Clear ×</button>
+        </div>
+    </div>
 
     <!-- =========================
          FOOTER
@@ -557,6 +761,15 @@
         </p>
 
         <div class="footer-right">
+            <a href="assets/Mathew-Babdang-Joseph-CV.pdf" download="Mathew-Babdang-Joseph-CV.pdf" class="mono footer-link">
+                CV ↓
+            </a>
+            <a href="https://linkedin.com/in/mathewbabdangjoseph" target="_blank" rel="noopener noreferrer" class="mono footer-link">
+                LINKEDIN ↗
+            </a>
+            <a href="https://github.com/jbmillenial" target="_blank" rel="noopener noreferrer" class="mono footer-link">
+                GITHUB ↗
+            </a>
             <a href="https://mathewjoseph.hashnode.dev" target="_blank" rel="noopener noreferrer" class="mono footer-link">
                 HASHNODE BLOG ↗
             </a>
@@ -567,10 +780,10 @@
     </footer>
 
     <!-- GSAP -->
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
 
     <!-- JavaScript -->
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>

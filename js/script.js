@@ -1,4 +1,63 @@
 // ========================================
+// THEME TOGGLE (LIGHT / DARK MODE)
+// ========================================
+
+(function initTheme() {
+    const root = document.documentElement;
+    const toggleBtn = document.getElementById("theme-toggle");
+    const mediaQuery = window.matchMedia("(prefers-color-scheme: light)");
+
+    function getCurrentTheme() {
+        return root.getAttribute("data-theme") === "light" ? "light" : "dark";
+    }
+
+    function applyTheme(theme, persist) {
+        root.setAttribute("data-theme", theme);
+
+        if (persist) {
+            try {
+                localStorage.setItem("theme", theme);
+            } catch (e) {}
+        }
+
+        if (toggleBtn) {
+            const nextTheme = theme === "dark" ? "light" : "dark";
+            toggleBtn.setAttribute("aria-label", `Switch to ${nextTheme} mode`);
+            toggleBtn.setAttribute("title", `Switch to ${nextTheme} mode`);
+            toggleBtn.setAttribute("aria-pressed", String(theme === "light"));
+        }
+    }
+
+    // Sync initial button attributes with the theme set in <head>
+    applyTheme(getCurrentTheme(), false);
+
+    if (toggleBtn) {
+        toggleBtn.addEventListener("click", () => {
+            const nextTheme = getCurrentTheme() === "dark" ? "light" : "dark";
+            applyTheme(nextTheme, true);
+        });
+    }
+
+    // Follow OS theme changes if user hasn't explicitly chosen a theme
+    const handleSystemChange = (event) => {
+        try {
+            if (!localStorage.getItem("theme")) {
+                applyTheme(event.matches ? "light" : "dark", false);
+            }
+        } catch (e) {
+            applyTheme(event.matches ? "light" : "dark", false);
+        }
+    };
+
+    if (mediaQuery.addEventListener) {
+        mediaQuery.addEventListener("change", handleSystemChange);
+    } else if (mediaQuery.addListener) {
+        mediaQuery.addListener(handleSystemChange);
+    }
+})();
+
+
+// ========================================
 // GSAP SETUP
 // ========================================
 
